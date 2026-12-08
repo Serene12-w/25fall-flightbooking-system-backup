@@ -10,6 +10,15 @@ This course project models passenger booking and airline administration in one a
 
 The project focuses on applying data structures to practical workflows: direct-flight lookup, multi-leg route planning, passenger and order indexing, seat selection, loyalty-based waitlists, and crew scheduling.
 
+## Application UI
+
+The Windows desktop launcher used to start the passenger and administration workflows:
+
+<p align="center">
+  <img src="docs/images/flight-ticket-system-launcher.png" alt="Flight Ticket System desktop launcher" width="230">
+  <br><em>Flight Ticket System launcher from the project demo.</em>
+</p>
+
 ## Features
 
 ### Passenger system
@@ -74,7 +83,7 @@ Airport coordinates feed a Haversine distance calculation. The application uses 
 These are course-project estimates based on the included data, not operational aviation dispatch calculations.
 
 <p align="center">
-  <img src="docs/images/haversine-distance-formula.png" alt="Haversine formula used to estimate great-circle distance" width="600">
+  <img src="docs/images/haversine-distance-formula.svg" alt="Haversine formula used to estimate great-circle distance" width="760">
   <br><em>Great-circle distance calculation used by the project.</em>
 </p>
 
@@ -100,7 +109,7 @@ test\build.bat
 airline_reservation.exe
 ```
 
-The batch file builds the C++17 Win32 application and writes `airline_reservation.exe` to the repository root. The repository also includes a prebuilt `FlightTicketSystem.exe`. On launch, choose the passenger GUI or administrator workflow. The demo administrator account is `admin` / `admin123`; it is for the local course demo only.
+The batch file builds the C++17 Win32 application and writes `airline_reservation.exe` to the repository root. The repository also includes a prebuilt `FlightTicketSystem.exe`. On launch, choose the passenger GUI or administrator workflow.
 
 ## Repository layout
 
@@ -119,6 +128,13 @@ The batch file builds the C++17 Win32 application and writes `airline_reservatio
 The repository does not currently contain a substantive automated test suite; `test/test_min.cpp` is a minimal stub. The project report describes manual demonstrations of passenger search, booking, payment, check-in, waitlisting, administration, scheduling, and flight-plan generation.
 
 The application uses local files rather than a database and does not receive live flight-status, delay, or weather updates. Its route, fuel, and weight calculations are demonstrations based on the project dataset.
+
+## Course materials
+
+These copies have been redacted for public sharing. Passenger identifiers, student IDs, payment details, sample crew identities, and demo credentials shown in screenshots have been removed.
+
+- [Project report (redacted PDF)](docs/FlightBookingSystem_Project_Report_Redacted.pdf)
+- [Presentation slides (redacted PPTX)](docs/FlightBookingSystem_Presentation_Redacted.pptx)
 
 ## Team · Group 8
 
