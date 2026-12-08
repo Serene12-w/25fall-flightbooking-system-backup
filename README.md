@@ -133,8 +133,8 @@ The application uses local files rather than a database and does not receive liv
 
 These copies have been redacted for public sharing. Passenger identifiers, student IDs, payment details, sample crew identities, and demo credentials shown in screenshots have been removed.
 
-- [Project report (redacted PDF)](docs/FlightBookingSystem_Project_Report_Redacted.pdf)
-- [Presentation slides (redacted PPTX)](docs/FlightBookingSystem_Presentation_Redacted.pptx)
+- [Project report (PDF)](docs/FlightBookingSystem_Project_Report_Redacted.pdf)
+- [Presentation slides (PPTX)](docs/FlightBookingSystem_Presentation_Redacted.pptx)
 
 ## Team · Group 8
 
